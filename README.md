@@ -10,6 +10,7 @@
 [![Release](https://img.shields.io/github/v/release/nazmiddin255/uz-paint?label=versiya)](https://github.com/nazmiddin255/uz-paint/releases/latest)
 [![License: MIT](https://img.shields.io/badge/litsenziya-MIT-green.svg)](LICENSE)
 ![Linux](https://img.shields.io/badge/Linux-GTK3-blue?logo=linux&logoColor=white)
+[![AI yordamida yaratilgan](https://img.shields.io/badge/AI%20yordamida-yaratilgan-8A2BE2)](#-qanday-yaratilgan)
 ![Size](https://img.shields.io/badge/hajmi-~180%20KB-orange)
 
 [Özbekça](#özbekça) · [English](#english)
@@ -67,6 +68,22 @@ make
 ./uz-paint
 ```
 
+### 🤖 Qanday yaratilgan
+
+Bu loyiha **AI (sun'iy intellekt) yordamida** yaratilgan. Loyiha kiçik bölgani uçun kodning katta qismini yoziş AI ga topşirildi, bu vaqtni tejaydi. Ammo loyiha qanday işlaşi, qaysi texnologiya nima uçun tanlangani va qanday tekşirilişi meniñ nazoratimda bölgan.
+
+Men nima qildim:
+- loyiha maqsadi va talablarini belgiladim;
+- texnologiyalarni tanladim (pastda nima uçun ekani yozilgan);
+- kodni ökib çiqdim, real kompyuterda sinab kördim;
+- topilgan xatolarni aniqlab, töğrilatdim va yakuniy variantni tasdiqladim.
+
+**Texnik tuzilişi:**
+- C tili va GTK3 + Cairo: Electron örniga tanlangan, natijada dastur ~180 KB va qöşimça runtime talab qilmaydi.
+- Kod modullarga bölingan: `core.c` (kanvas va tarix/undo), `brushes.c` (möyqalamlar), `shapes.c` (şakllar), `ops.c` (rasm amallari), `ui.c` (interfeys), `i18n.c` (özbekça/inglizça matnlar), umumiy holat `state.h` da.
+- Belgilar (ikonlar) rasm fayli emas, Cairo bilan koddan çiziladi — tayyor ikonlardan nusxa olinmagan.
+- `Makefile` orqali `pkg-config` bilan yiğiladi; GitHub Actions (`release.yml`) reliz paytida `.tar.gz` va `.deb` ni avtomatik yasaydi.
+
 ### Litsenziya
 
 [MIT](LICENSE) — bepul işlatiş, özgartiriş va tarqatiş mumkin.
@@ -112,6 +129,22 @@ sudo apt install build-essential libgtk-3-dev
 make
 ./uz-paint
 ```
+
+### 🤖 How it was built
+
+This project was built **with AI assistance**. Because it is small, most of the code was written by an AI to save time. How it works, which technologies were chosen and why, and how it was tested were decided and checked by me.
+
+My part:
+- defined the goal and the requirements;
+- chose the technologies (the reasons are listed below);
+- read through the code and tested it on real machines;
+- found bugs, got them fixed and approved the final version.
+
+**Technical overview:**
+- C with GTK3 + Cairo, chosen instead of Electron: the program is ~180 KB and needs no extra runtime.
+- Split into modules: `core.c` (canvas and undo history), `brushes.c`, `shapes.c`, `ops.c` (image operations), `ui.c`, `i18n.c` (Uzbek/English strings), shared state in `state.h`.
+- Icons are not image files — they are drawn in code with Cairo.
+- Built with a `Makefile` + `pkg-config`; GitHub Actions (`release.yml`) builds `.tar.gz` and `.deb` on release.
 
 ### License
 
