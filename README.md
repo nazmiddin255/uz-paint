@@ -10,8 +10,8 @@
 [![Release](https://img.shields.io/github/v/release/nazmiddin255/uz-paint?label=versiya)](https://github.com/nazmiddin255/uz-paint/releases/latest)
 [![License: MIT](https://img.shields.io/badge/litsenziya-MIT-green.svg)](LICENSE)
 ![Linux](https://img.shields.io/badge/Linux-GTK3-blue?logo=linux&logoColor=white)
-[![AI yordamida yaratilgan](https://img.shields.io/badge/AI%20yordamida-yaratilgan-8A2BE2)](#-qanday-yaratilgan)
-[![Dasturçi tomonidan tekşirilgan](https://img.shields.io/badge/dastur%C3%A7i-tek%C5%9Firgan-2EA44F)](#-qanday-yaratilgan)
+[![Claude Code bilan yaratilgan](https://img.shields.io/badge/Claude%20Code%20bilan-yaratilgan-d97757)](#-qanday-yaratilgan)
+[![Muallif tekşirgan](https://img.shields.io/badge/muallif-tek%C5%9Firgan-2EA44F)](#-qanday-yaratilgan)
 ![Size](https://img.shields.io/badge/hajmi-~180%20KB-orange)
 
 [Özbekça](#özbekça) · [English](#english)
@@ -71,7 +71,7 @@ make
 
 ### 🤖 Qanday yaratilgan
 
-Bu loyiha **AI (sun'iy intellekt) yordamida** yaratilgan. Loyiha kiçik bölgani uçun kodning katta qismini yoziş AI ga topşirildi, bu vaqtni tejaydi. Ammo loyiha qanday işlaşi, qaysi texnologiya nima uçun tanlangani va qanday tekşirilişi meniñ nazoratimda bölgan.
+Bu loyiha **AI (sun'iy intellekt, Claude Code) yordamida** yaratilgan. Loyiha kiçik bölgani uçun kodning katta qismini yoziş AI ga topşirildi, bu vaqtni tejaydi. Ammo loyiha qanday işlaşi, qaysi texnologiya nima uçun tanlangani va qanday tekşirilişi meniñ nazoratimda bölgan.
 
 ✅ **Barça kod dasturçi (loyiha muallifi) tomonidan tekşirilgan va real kompyuterda sinovdan ötkazilgan.**
 
@@ -135,7 +135,7 @@ make
 
 ### 🤖 How it was built
 
-This project was built **with AI assistance**. Because it is small, most of the code was written by an AI to save time. How it works, which technologies were chosen and why, and how it was tested were decided and checked by me.
+This project was built **with AI assistance (Claude Code)**. Because it is small, most of the code was written by an AI to save time. How it works, which technologies were chosen and why, and how it was tested were decided and checked by me.
 
 ✅ **All code has been reviewed and tested on real machines by the developer (project author).**
 
